@@ -11,8 +11,10 @@ pico_sdk_init()
 
 add_executable(my_blink
   main.c
-  flash_ops.c
+  flash_ops.h
   filesystem.c
+  custom_fgets.c
+  cli.c
 )
 
 pico_enable_stdio_usb(my_blink 1)
