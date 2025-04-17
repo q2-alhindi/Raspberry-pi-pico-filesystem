@@ -1,5 +1,24 @@
 # Worksheet 1 Part 2 - Filesystems
 
+## 📑 Table of Contents
+
+- [Overview](#overview)
+- [Getting Started](#getting-started)
+- [Essentials](#essentials)
+- [Initialising Project Environment](#initialising-project-environment)
+  - [Cloning the Pico SDK](#cloning-the-pico-sdk)
+  - [Cloning and Building the Project](#cloning-and-building-the-project)
+- [Running the Project](#running-the-project)
+- [File Structure](#file-structure)
+- [Project Elements](#project-elements)
+- [Implementation Details](#implementation-details)
+  - [filesystem.h](#filesystemh)
+  - [filesystem.c](#filesystemc)
+  - [cli.c](#clic)
+  - [main.c](#mainc)
+- [Output](#output)
+
+
 ## Overview
 This project focuses on implementing a simple filesystem for the Raspberry Pi Pico's onboard flash memory, where each flash block is treated as an independent file. The filesystem supports essential operations such as opening, reading, writing, seeking, and closing files, among many others, all while ensuring data integrity and safe access to flash memory. A command-line interface is also provided, allowing users to interact with the filesystem directly through terminal commands.
 
