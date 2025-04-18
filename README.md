@@ -1,6 +1,6 @@
 # Worksheet 1 Part 2 - Filesystems
 
-## 📑 Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Getting Started](#getting-started)
